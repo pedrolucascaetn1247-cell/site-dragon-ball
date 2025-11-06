@@ -1,0 +1,28 @@
+body {
+    color: white;
+    background: linear-gradient(45deg, rgb(35, 35, 107), rgb(17, 17, 82));
+    font-family: sans-serif;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+
+input {
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+button {
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: darkgrey;
+    box-shadow: 1px 1px 5px rgb(0, 0, 0);
+}
